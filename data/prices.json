@@ -1,0 +1,74 @@
+{
+  "updatedAt": "2026-12-15T04:35:49.043Z",
+  "prices": [
+    {
+      "id": "retrato",
+      "type": "Retrato",
+      "type_en": "Bust / Portrait",
+      "lineart": {
+        "brl": "15,00",
+        "usd": "5.00"
+      },
+      "cores_basicas": {
+        "brl": "25,00",
+        "usd": "10.00"
+      },
+      "renderizacao_completa": {
+        "brl": "40",
+        "usd": "15.00"
+      }
+    },
+    {
+      "id": "meio_corpo",
+      "type": "Meio corpo",
+      "type_en": "Half Body",
+      "lineart": {
+        "brl": "8,50",
+        "usd": "8.00"
+      },
+      "cores_basicas": {
+        "brl": "13,00",
+        "usd": "12.00"
+      },
+      "renderizacao_completa": {
+        "brl": "16,00",
+        "usd": "18.00"
+      }
+    },
+    {
+      "id": "corpo_inteiro",
+      "type": "Corpo inteiro",
+      "type_en": "Full Body",
+      "lineart": {
+        "brl": "10,00",
+        "usd": "10.00"
+      },
+      "cores_basicas": {
+        "brl": "15,00",
+        "usd": "15.00"
+      },
+      "renderizacao_completa": {
+        "brl": "19,50",
+        "usd": "22.00"
+      }
+    }
+  ],
+  "extraNotes": {
+    "cenario": {
+      "brl": "acréscimo de 20 a 50%",
+      "usd": "+20% to 50%"
+    },
+    "adicional_pessoa": {
+      "brl": "+50% do valor original",
+      "usd": "+50% of base price"
+    },
+    "pagamento": {
+      "brl": "50% antes e 50% depois",
+      "usd": "50% upfront, 50% upon completion"
+    },
+    "prazo": {
+      "brl": "3 a 5 dias",
+      "usd": "3 to 5 business days"
+    }
+  }
+}
