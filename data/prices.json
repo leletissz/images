@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:16:19.036Z",
+  "updatedAt": "2026-12-17T00:17:30.078Z",
   "prices": [
     {
       "id": "retrato",
@@ -55,12 +55,12 @@
   ],
   "extraNotes": {
     "cenario": {
-      "brl": "acréscimo de 20 a 50%",
-      "usd": "+20% to 50%"
+      "brl": "acréscimo de 20 a 60%",
+      "usd": "+20% to 60%"
     },
     "adicional_pessoa": {
-      "brl": "+50% do valor original",
-      "usd": "+50% of base price"
+      "brl": "+70% do valor original",
+      "usd": "+70% of base price"
     },
     "pagamento": {
       "brl": "50% antes e 50% depois",
