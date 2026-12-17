@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:35:49.043Z",
+  "updatedAt": "2026-12-17T00:16:19.036Z",
   "prices": [
     {
       "id": "retrato",
@@ -67,8 +67,8 @@
       "usd": "50% upfront, 50% upon completion"
     },
     "prazo": {
-      "brl": "3 a 5 dias",
-      "usd": "3 to 5 business days"
+      "brl": "O prazo será combinado conforme a complexidade da arte e minha disponibilidade.",
+      "usd": "The delivery time will be combined according to the complexity of the art and my availability."
     }
   }
 }
