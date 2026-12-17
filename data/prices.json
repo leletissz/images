@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:50:39.300Z",
+  "updatedAt": "2026-12-17T06:07:06.826Z",
   "prices": [
     {
       "id": "retrato",
@@ -7,15 +7,15 @@
       "type_en": "Bust / Portrait",
       "lineart": {
         "brl": "15,00",
-        "usd": "5.00"
+        "usd": "10.00"
       },
       "cores_basicas": {
         "brl": "25,00",
-        "usd": "10.00"
+        "usd": "15.00"
       },
       "renderizacao_completa": {
-        "brl": "40",
-        "usd": "15.00"
+        "brl": "40,00",
+        "usd": "25.00"
       }
     },
     {
@@ -23,16 +23,16 @@
       "type": "Meio corpo",
       "type_en": "Half Body",
       "lineart": {
-        "brl": "8,50",
-        "usd": "8.00"
+        "brl": "25,00",
+        "usd": "15.00"
       },
       "cores_basicas": {
-        "brl": "13,00",
-        "usd": "12.00"
+        "brl": "35,00",
+        "usd": "22.00"
       },
       "renderizacao_completa": {
-        "brl": "16,00",
-        "usd": "18.00"
+        "brl": "55,00",
+        "usd": "35.00"
       }
     },
     {
@@ -40,16 +40,16 @@
       "type": "Corpo inteiro",
       "type_en": "Full Body",
       "lineart": {
-        "brl": "10,00",
-        "usd": "10.00"
+        "brl": "45,00",
+        "usd": "25.00"
       },
       "cores_basicas": {
-        "brl": "15,00",
-        "usd": "15.00"
+        "brl": "65,00",
+        "usd": "35.00"
       },
       "renderizacao_completa": {
-        "brl": "19,50",
-        "usd": "22.00"
+        "brl": "85,00",
+        "usd": "50.00"
       }
     }
   ],
@@ -65,10 +65,6 @@
     "pagamento": {
       "brl": "50% antes e 50% depois",
       "usd": "50% upfront, 50% upon completion"
-    },
-    "prazo": {
-      "brl": "O prazo será combinado conforme a complexidade da arte e minha disponibilidade. O tempo estimado será informado durante a negociação.",
-      "usd": "The delivery time will be combined according to the complexity of the art and my availability. The estimated time will be informed during the negotiation."
     }
   }
 }
