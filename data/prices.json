@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:18:00.908Z",
+  "updatedAt": "2026-12-17T00:50:39.300Z",
   "prices": [
     {
       "id": "retrato",
@@ -67,8 +67,8 @@
       "usd": "50% upfront, 50% upon completion"
     },
     "prazo": {
-      "brl": "O prazo será combinado conforme a complexidade da arte e minha disponibilidade.",
-      "usd": "The delivery time will be combined according to the complexity of the art and my availability."
+      "brl": "O prazo será combinado conforme a complexidade da arte e minha disponibilidade. O tempo estimado será informado durante a negociação.",
+      "usd": "The delivery time will be combined according to the complexity of the art and my availability. The estimated time will be informed during the negotiation."
     }
   }
 }
