@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-12-19T03:26:20.900Z",
+  "texts": {
+    "brl": {
+      "titulo": "Sobre mim",
+      "nome": "Oi, eu sou a Letícia",
+      "subtitulo": "Desenhista e colecionadora de luz bonita",
+      "p1": "Letícia • 20 anos • Ela/Dela • Estudante de Enfermagem • Brasileira • ENTP •",
+      "p2": "Troque este texto pela sua história, ferramentas e programas favoritos.",
+      "chips": [
+        "OCs",
+        "cenários",
+        "fanarts",
+        "aquarela digital",
+        "morangos",
+        "laços"
+      ]
+    },
+    "usd": {
+      "titulo": "About me",
+      "nome": "Hi, I'm Letícia",
+      "subtitulo": "Illustrator and collector of pretty light",
+      "p1": "Letícia • 20 years old • She/Her • Nursing Student • Brazilian • ENTP •",
+      "p2": "Replace this text with your story, favorite tools and software.",
+      "chips": [
+        "OCs",
+        "backgrounds",
+        "fanarts",
+        "digital watercolor",
+        "strawberries",
+        "ribbons"
+      ]
+    }
+  },
+  "photo": {
+    "imageUrl": "https://raw.githubusercontent.com/leletissz/images/main/images/about/1797650456193-Captura_de_tela_20261219_001759.webp",
+    "alt": "",
+    "zoom": 1,
+    "posX": 50,
+    "posY": 50
+  }
+}
